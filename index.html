@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="left">
+        <button class="round" aria-label="Menu">☰</button
+        ><a class="logo" href="#"
+          ><span class="play"></span>YouTube<sup>US</sup></a
+        >
+      </div>
+      <div class="search">
+        <form onsubmit="event.preventDefault()">
+          <input
+            type="search"
+            placeholder="Search"
+            aria-label="Search"
+          /><button aria-label="Search">⌕</button>
+        </form>
+        <button class="round voice" aria-label="Voice search">♩</button>
+      </div>
+      <div class="right">
+        <button class="create">＋ Create</button
+        ><button class="round" aria-label="Notifications">♧</button>
+        <div class="avatar">M</div>
+      </div>
+    </header>
+    <aside class="nav">
+      <a class="current" href="#"><span class="ico">⌂</span><span>Home</span></a
+      ><a href="#"><span class="ico">▣</span><span>Shorts</span></a
+      ><a href="#"><span class="ico">▤</span><span>Subscriptions</span></a>
+      <div class="divider"></div>
+      <div class="heading">You　›</div>
+      <a href="#"><span class="ico">◷</span><span>History</span></a
+      ><a href="#"><span class="ico">▤</span><span>Playlists</span></a
+      ><a href="#"><span class="ico">▶</span><span>Your videos</span></a
+      ><a href="#"><span class="ico">◴</span><span>Watch later</span></a
+      ><a href="#"><span class="ico">♡</span><span>Liked videos</span></a>
+      <div class="divider"></div>
+      <div class="heading">Explore</div>
+      <a href="#"><span class="ico">♫</span><span>Music</span></a
+      ><a href="#"><span class="ico">♧</span><span>Gaming</span></a
+      ><a href="#"><span class="ico">▣</span><span>News</span></a>
+    </aside>
+    <main class="main">
+      <nav class="chips" aria-label="Video categories">
+        <button class="on">All</button><button>Music</button
+        ><button>Live</button><button>Gaming</button><button>Mixes</button
+        ><button>News</button><button>Podcasts</button
+        ><button>Recently uploaded</button><button>Watched</button
+        ><button>New to you</button>
+      </nav>
+      <section class="grid" aria-label="Recommended videos">
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Mountain landscape"
+            /><span class="time">18:42</span>
+          </div>
+          <div class="details">
+            <span class="channel">N</span>
+            <div class="copy">
+              <h2 class="title">
+                A peaceful escape into the mountains | Cinematic travel film
+              </h2>
+              <p class="meta">Northbound Studio<br />1.2M views · 3 days ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Starry night sky"
+            /><span class="time">2:14:08</span>
+          </div>
+          <div class="details">
+            <span class="channel" style="background: #415c9a">A</span>
+            <div class="copy">
+              <h2 class="title">
+                Deep focus: ambient sounds for work, study and creativity
+              </h2>
+              <p class="meta">Ambient Room<br />8.6M views · 1 month ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Laptop on a desk"
+            /><span class="time">24:16</span>
+          </div>
+          <div class="details">
+            <span class="channel" style="background: #a9573d">C</span>
+            <div class="copy">
+              <h2 class="title">
+                I built a tiny website in one weekend — here's what I learned
+              </h2>
+              <p class="meta">Code with Sam<br />482K views · 6 days ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Portrait in warm sunlight"
+            /><span class="time">12:09</span>
+          </div>
+          <div class="details">
+            <span class="channel" style="background: #bc715b">L</span>
+            <div class="copy">
+              <h2 class="title">
+                A slower morning routine that changed my entire week
+              </h2>
+              <p class="meta">Lena Creates<br />936K views · 2 weeks ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Colorful gaming setup"
+            /><span class="time">31:55</span>
+          </div>
+          <div class="details">
+            <span class="channel" style="background: #7952a2">P</span>
+            <div class="copy">
+              <h2 class="title">
+                The most relaxing games to play after a long day
+              </h2>
+              <p class="meta">Pixel Harbor<br />217K views · 1 day ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img
+              src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              alt="Sunrise over a green field"
+            /><span class="time">8:37</span>
+          </div>
+          <div class="details">
+            <span class="channel" style="background: #357a72">W</span>
+            <div class="copy">
+              <h2 class="title">
+                The science of building habits that actually last
+              </h2>
+              <p class="meta">Well Made<br />1.8M views · 5 days ago</p>
+            </div>
+            <button class="more" aria-label="More options">⋮</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
